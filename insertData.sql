@@ -34,19 +34,19 @@ insert into dishes (category_id, chef_id, name, price, description, image_url, c
    'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/mango-sticky-rice.jpg', 500, null),
   ((select id from categories where slug = 'dessert-delights'), (select id from chefs where name = 'Apisit'),
    'Khanom Krok', 19, 'A delicious sweet rice cake with a crispy exterior and soft, creamy interior.',
-   'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/khanom-krok.jpg', 250, null, 1),
+   'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/khanom-krok.jpg', 250, null),
   ((select id from categories where slug = 'dessert-delights'), (select id from chefs where name = 'Achira'),
    'Lod Chong', 25, 'A refreshing Thai dessert made with pandan-flavored rice noodles, coconut milk, and crushed ice.',
-   'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/lod-chong.jpg', 350, null, 1),
+   'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/lod-chong.jpg', 350, null),
   ((select id from categories where slug = 'drinks-beverages'), (select id from chefs where name = 'Hasuwan'),
    'Thai Iced Tea', 39, 'A sweet and creamy Thai beverage made with black tea, milk, and sugar.',
    'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/thai-iced-tea.jpg', 300, null),
   ((select id from categories where slug = 'drinks-beverages'), (select id from chefs where name = 'Taofix'),
    'Tala Cocoa', 59, 'A highly popular, viral craft cocoa brand and vintage food truck cafe based in Nakhon Si Thammarat, Thailand.',
-   'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/tala-cocoa.jpg', 250, null, 1),
+   'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/tala-cocoa.jpg', 250, null),
   ((select id from categories where slug = 'drinks-beverages'), (select id from chefs where name = 'Kritchanon'),
    'Nam Kek Huay', 15, 'A refreshing, sweet floral beverage made by boiling dried yellow chrysanthemum flowers and sweetening them with cane or rock sugar.',
-   'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/nam-kek-huay.jpg', 150, null, 1);
+   'https://YOUR-PROJECT-REF.supabase.co/storage/v1/object/public/dish-images/nam-kek-huay.jpg', 150, null);
 
 insert into dish_ingredients (dish_id, ingredient) values
   ((select id from dishes where name = 'Pad Kra Pao Kai'), 'Minced chicken'),
