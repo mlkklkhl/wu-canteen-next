@@ -1,3 +1,9 @@
+-- ==========================================================
+-- ล้างข้อมูลเก่าทั้งหมดก่อน กันปัญหาข้อมูลซ้ำ/ค้างจากรอบก่อน
+-- ==========================================================
+truncate table dish_allergens, dish_ingredients, dishes, chefs, categories
+  restart identity cascade;
+
 -- Categories
 insert into categories (slug, name, description) values
   ('thai-classics', 'Thai Classics', 'Our most-loved dishes, made fresh every day.'),
