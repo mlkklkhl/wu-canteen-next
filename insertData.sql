@@ -53,7 +53,7 @@ insert into dish_ingredients (dish_id, ingredient) values
   ((select id from dishes where name = 'Pad Kra Pao Kai'), 'Holy basil'),
   ((select id from dishes where name = 'Pad Kra Pao Kai'), 'Chili & garlic'),
   ((select id from dishes where name = 'Vegetable Fried Rice'), 'Vegetables'),
-  ((select id from dishes where name = 'Vegetable Fried Rice'), 'Tofu', 2),
+  ((select id from dishes where name = 'Vegetable Fried Rice'), 'Tofu'),
   ((select id from dishes where name = 'Vegetable Fried Rice'), 'Carrots & garlic'),
   ((select id from dishes where name = 'Green Curry Chicken'), 'Chicken'),
   ((select id from dishes where name = 'Green Curry Chicken'), 'Coconut milk'),
